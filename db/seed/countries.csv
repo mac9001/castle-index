@@ -1,0 +1,48 @@
+id,name,iso2,region_id
+at,Austria,AT,western-europe
+ca,Canada,CA,africa-americas
+ch,Switzerland,CH,western-europe
+cn,China,CN,east-southeast-asia
+co,Colombia,CO,africa-americas
+cu,Cuba,CU,africa-americas
+cz,Czechia,CZ,central-eastern-europe
+de,Germany,DE,western-europe
+dk,Denmark,DK,british-isles-nordics
+eg,Egypt,EG,mediterranean-middle-east
+es,Spain,ES,mediterranean-middle-east
+et,Ethiopia,ET,africa-americas
+fi,Finland,FI,british-isles-nordics
+fr,France,FR,western-europe
+gb,United Kingdom,GB,british-isles-nordics
+ge,Georgia,GE,central-eastern-europe
+gh,Ghana,GH,africa-americas
+hu,Hungary,HU,central-eastern-europe
+il,Israel,IL,mediterranean-middle-east
+in,India,IN,south-central-asia
+ir,Iran,IR,mediterranean-middle-east
+it,Italy,IT,mediterranean-middle-east
+jp,Japan,JP,east-southeast-asia
+ke,Kenya,KE,africa-americas
+kn,Saint Kitts and Nevis,KN,africa-americas
+kr,South Korea,KR,east-southeast-asia
+lk,Sri Lanka,LK,south-central-asia
+lt,Lithuania,LT,central-eastern-europe
+ma,Morocco,MA,mediterranean-middle-east
+mt,Malta,MT,mediterranean-middle-east
+nl,Netherlands,NL,western-europe
+no,Norway,NO,british-isles-nordics
+om,Oman,OM,mediterranean-middle-east
+pe,Peru,PE,africa-americas
+pk,Pakistan,PK,south-central-asia
+pl,Poland,PL,central-eastern-europe
+pr,Puerto Rico,PR,africa-americas
+pt,Portugal,PT,mediterranean-middle-east
+ro,Romania,RO,central-eastern-europe
+ru,Russia,RU,central-eastern-europe
+se,Sweden,SE,british-isles-nordics
+si,Slovenia,SI,central-eastern-europe
+sk,Slovakia,SK,central-eastern-europe
+sy,Syria,SY,mediterranean-middle-east
+tr,Turkey,TR,mediterranean-middle-east
+us,United States,US,africa-americas
+za,South Africa,ZA,africa-americas

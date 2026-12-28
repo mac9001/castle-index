@@ -1,0 +1,103 @@
+castle_id,target_site,target_slug,target_name,relation_note
+neuschwanstein-castle,landmark,neuschwanstein-castle,Neuschwanstein Castle,Companion landmark profile with visitor overview and Bavarian silhouette context.
+neuschwanstein-castle,mountain,alps,Alps,Set along the northern alpine foothills overlooking the Alpsee and Pöllat Gorge.
+himeji-castle,landmark,himeji-castle,Himeji Castle,Companion landmark dossier featuring architectural highlights and heritage status.
+himeji-castle,leader,tokugawa-ieyasu,Tokugawa Ieyasu,Himeji’s iconic early-modern expansion under Ikeda Terumasa consolidated Tokugawa rule in western Japan.
+mont-saint-michel,landmark,mont-saint-michel,Mont-Saint-Michel,Companion landmark entry covering the tidal island abbey and UNESCO bay ecosystem.
+tower-of-london,landmark,tower-of-london,Tower of London,Companion landmark profile highlighting the White Tower and Crown Jewels.
+tower-of-london,leader,william-the-conqueror,William the Conqueror,Commissioned the original Caen-stone White Tower keep shortly after the Norman Conquest.
+tower-of-london,leader,henry-viii,Henry VIII,Expanded Tudor royal lodgings and made the fortress central to sixteenth-century court politics.
+tower-of-london,leader,elizabeth-i,Elizabeth I,Imprisoned here as a princess before ruling England from the royal palace precinct.
+alhambra,landmark,alhambra,Alhambra,Companion landmark entry detailing the Nasrid palaces and Generalife gardens.
+alhambra,leader,isabella-i-of-castile,Isabella I of Castile,Received the surrender of Granada’s Nasrid citadel in January 1492.
+alhambra,leader,ferdinand-ii-of-aragon,Ferdinand II of Aragon,Co-led the Reconquista campaign culminating in the treaty transfer of the Alhambra.
+edinburgh-castle,landmark,edinburgh-castle,Edinburgh Castle,Companion landmark profile featuring Castle Rock and Scotland’s Honours of the Realm.
+windsor-castle,landmark,windsor-castle,Windsor Castle,Companion landmark entry covering royal residences and St. George’s Chapel.
+windsor-castle,leader,william-the-conqueror,William the Conqueror,Selected the chalk bluff above the Thames to anchor the Norman ring of castles around London.
+prague-castle,landmark,prague-castle-prazsky-hrad,Prague Castle (Pražský hrad),Companion landmark entry covering St. Vitus Cathedral and the royal precinct.
+prague-castle,leader,charles-iv-holy-roman-emperor,Charles IV,Transformed Prague Castle into an imperial capital and launched St. Vitus Cathedral.
+malbork-castle,landmark,malbork-castle,Malbork Castle,Companion landmark profile of Europe’s largest brick Gothic fortress complex.
+chateau-de-chambord,landmark,chateau-de-chambord,Château de Chambord,Companion landmark entry on the Renaissance hunting palace and double-helix stair.
+carcassonne,landmark,carcassonne-citadel,Carcassonne Citadel,Companion landmark dossier on the double-walled Languedoc fortress town.
+carcassonne,mountain,pyrenees,Pyrenees,Guarded the strategic frontier corridor leading southward toward the eastern Pyrenees.
+matsumoto-castle,landmark,matsumoto-castle,Matsumoto Castle,Companion landmark profile of the black-lacquered flatland keep.
+osaka-castle,landmark,osaka-castle,Osaka Castle,Companion landmark dossier detailing the reconstructed keep and moat park.
+osaka-castle,leader,toyotomi-hideyoshi,Toyotomi Hideyoshi,Built the colossal original stone stronghold as the political capital of unified Japan.
+osaka-castle,leader,tokugawa-ieyasu,Tokugawa Ieyasu,Besieged and dismantled the Toyotomi fortress in 1614–1615 to secure shogunal supremacy.
+mehrangarh-fort,landmark,mehrangarh-fort,Mehrangarh Fort,Companion landmark profile of Jodhpur’s clifftop sandstone citadel.
+red-fort-delhi,landmark,red-fort-lal-qila,Red Fort (Lal Qila),Companion landmark profile of Delhi’s Mughal sandstone imperial compound.
+red-fort-delhi,leader,shah-jahan,Shah Jahan,Commissioned the Red Fort in 1639 as the centerpiece of his new capital Shahjahanabad.
+red-fort-delhi,leader,aurangzeb,Aurangzeb,Ruled the Mughal Empire from the palace precinct and added the Pearl Mosque (Moti Masjid).
+amber-fort,landmark,amber-fort-amer,Amber Fort (Amer),Companion landmark profile featuring Maota Lake and the Sheesh Mahal.
+citadel-of-aleppo,landmark,citadel-of-aleppo,Citadel of Aleppo,Companion landmark entry on the ancient limestone mound fortress.
+cairo-citadel,landmark,citadel-of-saladin-mosque-of-muhammad-ali,Citadel of Saladin & Mosque of Muhammad Ali,Companion landmark dossier covering the hilltop fortress and alabaster mosque.
+cairo-citadel,leader,saladin,Saladin,Founded Cairo’s monumental stone citadel on the Mokattam Hills in 1176 against Crusader threats.
+castillo-san-felipe-del-morro,landmark,castillo-san-felipe-del-morro,Castillo San Felipe del Morro,Companion landmark profile of Old San Juan’s six-tiered coastal citadel.
+castillo-san-felipe-del-morro,leader,philip-ii-of-spain,Philip II of Spain,Authorized major masonry expansions protecting Caribbean silver fleets entering San Juan.
+castillo-de-san-marcos,landmark,castillo-de-san-marcos,Castillo de San Marcos,Companion landmark dossier detailing St. Augustine’s shell-limestone star fort.
+citadelle-of-quebec,landmark,quebec-citadelle,Quebec Citadelle,Companion landmark entry covering Cap Diamant’s active garrison star fortress.
+buda-castle,landmark,buda-castle-fisherman-s-bastion,Buda Castle & Fisherman's Bastion,Companion landmark profile overlooking the Danube in Budapest.
+bran-castle,landmark,bran-castle,Bran Castle,Companion landmark profile of Transylvania’s hilltop customs stronghold.
+bran-castle,mountain,carpathians,Carpathians,Guards the Rucăr-Bran mountain pass cutting across the Southern Carpathians.
+corvin-castle,mountain,carpathians,Carpathians,Anchors the southwestern Transylvanian edge of the Carpathian basin.
+hohenzollern-castle,mountain,alps,Alps,Commands clear panoramic sightlines southward from the Swabian Jura toward the Alps.
+conwy-castle,landmark,conwy-castle,Conwy Castle,Companion landmark dossier on Edward I’s estuary castle and town walls.
+conwy-castle,leader,edward-i-of-england,Edward I of England,Commissioned Conwy as part of his Iron Ring securing northern Wales.
+caernarfon-castle,landmark,caernarfon-castle,Caernarfon Castle,Companion landmark profile detailing the banded polygonal masonry and Eagle Tower.
+caernarfon-castle,leader,edward-i-of-england,Edward I of England,Built Caernarfon to project imperial plantagenet rule across the Menai Strait.
+alcazar-of-segovia,landmark,alcazar-of-segovia,Alcázar of Segovia,Companion landmark dossier on Segovia’s cliff-prow royal palace.
+pena-palace,landmark,pena-palace,Pena Palace,Companion landmark profile of Sintra’s hilltop Romanticist palace.
+castel-del-monte,landmark,mole-castel-del-monte,Mole & Castel del Monte,Related landmark reference for Frederick II’s geometric Apulian octagon.
+castel-del-monte,leader,frederick-ii-holy-roman-emperor,Frederick II,Commissioned the mathematically exact octagonal citadel around 1240.
+castel-sant-angelo,landmark,castel-sant-angelo,Castel Sant'Angelo,Companion landmark profile of the Tiber-side fortress and Passetto corridor.
+castel-sant-angelo,leader,hadrian,Hadrian,Constructed the massive cylindrical mausoleum core along the Tiber between 134 and 139 CE.
+kronborg-castle,landmark,kronborg-castle,Kronborg Castle,Companion landmark dossier on Denmark’s Øresund fortress immortalized in Hamlet.
+spis-castle,landmark,spis-castle,Spiš Castle,Companion landmark profile of Slovakia’s sprawling travertine hilltop ruin.
+spis-castle,mountain,carpathians,Carpathians,Overlooks the eastern valleys flanking the Tatra arm of the Carpathians.
+orava-castle,mountain,carpathians,Carpathians,Rises above the Orava River deep inside the Western Carpathians.
+bojnice-castle,mountain,carpathians,Carpathians,Framed by the forested Strážov ridges of the Western Carpathians.
+chillon-castle,mountain,alps,Alps,Guards the narrow lakeside Alpine corridor leading toward the Great St. Bernard Pass.
+suomenlinna,landmark,suomenlinna-sea-fortress,Suomenlinna Sea Fortress,Companion landmark dossier on Helsinki’s six-island granite sea citadel.
+moscow-kremlin,landmark,moscow-kremlin,Moscow Kremlin,Companion landmark profile covering the citadel walls, cathedrals, and towers.
+moscow-kremlin,leader,ivan-iv-of-russia,Ivan IV of Russia,Expanded the Kremlin’s state complex and built St. Basil’s Cathedral outside its walls.
+rumeli-hisari,leader,mehmed-ii,Mehmed II,Constructed the strait fortress in four months in 1452 to sever Constantinople’s sea lines.
+bodrum-castle,leader,suleiman-the-magnificent,Suleiman the Magnificent,Accepted the Hospitaller garrison’s surrender of Bodrum Castle in January 1523.
+masada,landmark,masada-national-park,Masada National Park,Companion landmark profile covering Herod’s desert plateau fortress and Roman ramp.
+arg-e-bam,landmark,bam-citadel-arg-e-bam,Bam Citadel (Arg-e Bam),Companion landmark dossier detailing the Silk Road adobe citadel.
+lahore-fort,landmark,lahore-fort-shahi-qila,Lahore Fort (Shahi Qila),Companion landmark profile on the Mughal Picture Wall and Sheesh Mahal.
+lahore-fort,leader,akbar,Akbar,Rebuilt Lahore Fort in massive kiln-fired brick as a northern Mughal capital.
+lahore-fort,leader,shah-jahan,Shah Jahan,Commissioned the gleaming marble pavilions and Sheesh Mahal mirror palace.
+sigiriya,landmark,sigiriya-lion-rock,Sigiriya (Lion Rock),Companion landmark dossier on Sri Lanka’s volcanic-plug sky palace and frescoes.
+hwaseong-fortress,landmark,suwon-hwaseong-fortress,Suwon Hwaseong Fortress,Companion landmark profile on King Jeongjo’s late-eighteenth-century fortress walls.
+potala-palace,landmark,potala-palace,Potala Palace,Companion landmark entry on Lhasa’s soaring cliff-top palace complex.
+potala-palace,mountain,himalayas,Himalayas,Rises across the Tibetan Plateau north of the main Himalayan crest.
+fort-jesus,landmark,fort-jesus,Fort Jesus,Companion landmark dossier on Mombasa’s Portuguese-Omani coral fortress.
+ait-benhaddou,landmark,ait-benhaddou,Aït Benhaddou,Companion landmark profile on Morocco’s fortified earthen caravan ksar.
+ait-benhaddou,mountain,atlas-mountains,Atlas Mountains,Guards the southern caravan approaches emerging from the High Atlas passes.
+castillo-san-felipe-de-barajas,landmark,walled-city-of-cartagena-castillo-san-felipe-de-barajas,Walled City of Cartagena (Castillo San Felipe de Barajas),Companion landmark profile on Cartagena’s fortified Spanish Main harbor.
+sacsayhuaman,landmark,sacsayhuaman,Sacsayhuamán,Companion landmark dossier on Cusco’s interlocking megalithic Inca terraces.
+sacsayhuaman,mountain,andes,Andes,Commands the high Cusco basin inside the Peruvian Andes.
+kuelap,mountain,andes,Andes,Rises atop a 3,000-meter cloud-forest limestone ridge in the northern Peruvian Andes.
+fasil-ghebbi,mountain,ethiopian-highlands,Ethiopian Highlands,Set across the basalt highland plateau around Gondar in northern Ethiopia.
+heidelberg-castle,landmark,heidelberg-castle,Heidelberg Castle,Companion landmark profile of the red-sandstone Neckar valley palace ruin.
+wartburg-castle,landmark,wartburg-castle,Wartburg Castle,Companion landmark dossier covering Eisenach’s Romanesque palas and Reformation history.
+chateau-de-chenonceau,landmark,chateau-de-chenonceau,Château de Chenonceau,Companion landmark entry on the arched gallery palace spanning the River Cher.
+chateau-de-fontainebleau,landmark,chateau-de-fontainebleau,Château de Fontainebleau,Companion landmark dossier on the French royal residence and formal gardens.
+chateau-de-fontainebleau,leader,napoleon-bonaparte,Napoleon Bonaparte,Used Fontainebleau as a principal imperial court and abdicated here in April 1814.
+wawel-royal-castle,landmark,wawel-royal-castle,Wawel Royal Castle,Companion landmark profile on Kraków’s Vistula-bluff royal precinct.
+kazan-kremlin,landmark,kazan-kremlin-kul-sharif-mosque,Kazan Kremlin & Kul Sharif Mosque,Companion landmark dossier on Kazan’s white-stone citadel ensemble.
+kazan-kremlin,leader,ivan-iv-of-russia,Ivan IV of Russia,Captured Kazan in 1552 and ordered the stone reconstruction of its fortified kremlin.
+narikala-fortress,landmark,narikala-fortress,Narikala Fortress,Companion landmark profile on Tbilisi’s hilltop citadel above the Mtkvari gorge.
+neuf-brisach,leader,sebastien-le-prestre-de-vauban,Sébastien Le Prestre de Vauban,Designed Neuf-Brisach as the supreme statement of his octagonal Third System fortification theory.
+citadel-of-besancon,leader,sebastien-le-prestre-de-vauban,Sébastien Le Prestre de Vauban,Engineered Besançon’s cliff-locked bastion fronts for Louis XIV’s eastern border.
+citadel-of-besancon,leader,louis-xiv,Louis XIV,Financed Vauban’s eastern citadel ring after annexing Franche-Comté.
+fort-st-elmo,landmark,valletta-grand-harbour-upper-barrakka,Valletta Grand Harbour & Upper Barrakka,Companion landmark context covering Valletta’s fortified harbor bastion network.
+citadel-of-qaitbay,landmark,qaitbay-citadel,Qaitbay Citadel,Companion landmark dossier on Alexandria’s Pharos-site coastal fortress.
+jaisalmer-fort,landmark,jaisalmer-fort-sonar-qila,Jaisalmer Fort (Sonar Qila),Companion landmark profile on Rajasthan’s living golden sandstone citadel.
+kumamoto-castle,landmark,kumamoto-castle,Kumamoto Castle,Companion landmark dossier detailing the curved basalt musha-gaeshi ramparts.
+nijo-castle,leader,tokugawa-ieyasu,Tokugawa Ieyasu,Commissioned Nijō Castle in 1601 to anchor Tokugawa authority beside the Imperial Palace.
+nagoya-castle,leader,tokugawa-ieyasu,Tokugawa Ieyasu,Ordered Nagoya Castle constructed in 1610 to guard the strategic Tōkaidō corridor.
+brimstone-hill-fortress,landmark,brimstone-hill-fortress,Brimstone Hill Fortress,Companion landmark dossier on St. Kitts’s volcanic-hill basalt citadel.
+hohensalzburg-fortress,landmark,hohensalzburg-fortress,Hohensalzburg Fortress,Companion landmark profile on Salzburg’s intact Festungsberg stronghold.
+hohensalzburg-fortress,mountain,alps,Alps,Rises at the northern rim of the Eastern Alps above the Salzach River.
+predjama-castle,mountain,alps,Alps,Set inside the karst cliffs bordering the southeastern Alpine foreland.
