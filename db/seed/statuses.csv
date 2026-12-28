@@ -1,0 +1,5 @@
+id,name,sort_order,description
+intact,Intact,1,"Retains its primary historic walls, keep, or palatial interiors largely unbroken through continuous occupation, garrison maintenance, or conservative preservation."
+restored,Restored,2,"Substantially reconstructed or consolidated following war damage, earthquakes, fires, or centuries of neglect so visitors can read the complete historic silhouette."
+partial-ruin,Partial Ruin,3,"Preserves dramatic standing curtain walls, gatehouses, or tower shells alongside roofless courtyards, collapsed wings, or open-air archaeological wards."
+ruin,Ruin,4,"Survives primarily as weathered foundations, earthen ramparts, broken bastions, or fragmented cliff masonry revealing historic layout and defensive engineering."

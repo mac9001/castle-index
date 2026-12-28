@@ -1,0 +1,9 @@
+id,name,sort_order,description
+medieval-stone,Medieval Stone Castle,1,"Curtain-walled stone keeps, gatehouses, crenellated towers, and concentric baileys engineered during Europe’s feudal age to resist battering rams, scaling ladders, and trebuchets."
+concentric-crusader,Concentric Crusader,2,"Layered rings of outer and inner walls where inner ramparts tower above outer defenses, eliminating dead ground and enabling overlapping crossbow and arrow fire."
+japanese-hirayamajiro,Japanese Hirayamajiro & Castle,3,"Multi-tiered plaster-and-timber tenshu keeps seated atop steep battered dry-stone ishigaki bases, labyrinthine courtyards (maru), and curved defensive moats."
+star-fort-bastion,Star Fort & Bastion,4,"Trace italienne angular polygonal earthworks, low thick masonry ramparts, ravelins, and flanking bastions designed specifically to absorb cannon fire and deny blind angles."
+palace-chateau,Palace & Château,5,"Fortified residences reshaped into royal showpieces, blending moats, corner towers, or curtain walls with Renaissance wings, gilded reception halls, and formal gardens."
+citadel-kremlin,Citadel & Kremlin,6,"Walled urban acropolises enclosing cathedrals, mosques, armories, treasuries, and royal courts to shelter an entire capital’s ruling center behind monumental perimeter ramparts."
+cliff-hilltop-fort,Cliff & Hilltop Fortress,7,"Strongholds fused directly into sheer basalt plugs, limestone mesas, desert scarps, or mountain saddles where vertical geology replaces miles of artificial wall."
+colonial-coastal-fort,Colonial & Coastal Fort,8,"Maritime battery forts erected along straits, capes, harbors, and trade routes to command sea lanes, resist naval bombardment, and guard colonial ports."
