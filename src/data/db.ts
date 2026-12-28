@@ -22,15 +22,15 @@ export const countriesMap = new Map<string, Country>(dataset.countries.map((c) =
 export const castlesMap = new Map<string, Castle>(dataset.castles.map((c) => [c.id, c]));
 
 export const LANDMARK_SITE_URL = (
-  import.meta.env.VITE_LANDMARK_SITE_URL ?? 'https://landmark-index.mac9001.workers.dev'
+  import.meta.env.VITE_LANDMARK_SITE_URL ?? 'https://landmarkindex.mainindex.fun'
 ).replace(/\/$/, '');
 
 export const LEADER_SITE_URL = (
-  import.meta.env.VITE_LEADER_SITE_URL ?? 'https://leader-index.mac9001.workers.dev'
+  import.meta.env.VITE_LEADER_SITE_URL ?? 'https://leaderindex.mainindex.fun'
 ).replace(/\/$/, '');
 
 export const MOUNTAIN_SITE_URL = (
-  import.meta.env.VITE_MOUNTAIN_SITE_URL ?? 'https://mountain-index.mac9001.workers.dev'
+  import.meta.env.VITE_MOUNTAIN_SITE_URL ?? 'https://mountainindex.mainindex.fun'
 ).replace(/\/$/, '');
 
 export function getCrosslinkUrl(site: CrosslinkSite, slug: string): string {
