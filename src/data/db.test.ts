@@ -87,13 +87,13 @@ const REQUIRED_FLAGSHIPS = [
 ];
 
 describe('Castle Index normalized dataset', () => {
-  it('contains exactly 100 unique castles ranked 1..100', () => {
-    expect(dataset.castles).toHaveLength(100);
-    expect(dataset.counts.castles).toBe(100);
+  it('contains exactly 300 unique castles ranked 1..300', () => {
+    expect(dataset.castles).toHaveLength(300);
+    expect(dataset.counts.castles).toBe(300);
     const ids = new Set(dataset.castles.map((c) => c.id));
-    expect(ids.size).toBe(100);
+    expect(ids.size).toBe(300);
     const ranks = dataset.castles.map((c) => c.rank).sort((a, b) => a - b);
-    expect(ranks).toEqual(Array.from({ length: 100 }, (_, i) => i + 1));
+    expect(ranks).toEqual(Array.from({ length: 300 }, (_, i) => i + 1));
   });
 
   it('includes all required flagship castles and fortresses', () => {
@@ -139,7 +139,7 @@ describe('Castle Index normalized dataset', () => {
       expect(c.defense_score).toBe(expectedTotal);
       expect(c.defense_tier).toBe(getDefenseTier(expectedTotal));
       expect(c.defense_rank).toBeGreaterThanOrEqual(1);
-      expect(c.defense_rank).toBeLessThanOrEqual(100);
+      expect(c.defense_rank).toBeLessThanOrEqual(300);
       expect(c.wikipedia_slug.length).toBeGreaterThan(0);
     }
   });
